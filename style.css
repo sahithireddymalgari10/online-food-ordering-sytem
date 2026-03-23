@@ -1,38 +1,72 @@
 body {
-font-family: Arial;
-text-align: center;
-background-color: #f5f5f5;
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f4f4f4;
 }
 
-h1 {
+header {
 background-color: orange;
-padding: 10px;
 color: white;
+text-align: center;
+padding: 15px;
 }
 
-#menu {
+main {
 display: flex;
-justify-content: center;
+justify-content: space-around;
+padding: 20px;
+}
+
+/* MENU */
+.menu-container {
+display: flex;
 gap: 20px;
 flex-wrap: wrap;
 }
 
 .food {
 background: white;
-border: 1px solid #ccc;
 padding: 15px;
-width: 150px;
 border-radius: 10px;
+width: 180px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+text-align: center;
 }
 
-button {
-background-color: green;
+.food button {
+background: green;
 color: white;
 border: none;
 padding: 5px 10px;
 cursor: pointer;
 }
 
-button:hover {
-background-color: darkgreen;
+.food button:hover {
+background: darkgreen;
+}
+
+/* CART */
+.cart-section {
+background: white;
+padding: 20px;
+border-radius: 10px;
+width: 250px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.cart-section button {
+background: blue;
+color: white;
+border: none;
+padding: 8px;
+cursor: pointer;
+width: 100%;
+}
+
+.cart-section button:hover {
+background: darkblue;
+}
+
+li {
+margin: 5px 0;
 }

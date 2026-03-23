@@ -1,7 +1,74 @@
 [
-{"id":1, "name":"Pizza", "price":200},
-{"id":2, "name":"Burger", "price":120},
-{"id":3, "name":"Pasta", "price":150},
-{"id":4, "name":"Fries", "price":80},
-{"id":5, "name":"Sandwich", "price":100}
+{
+"id": 1,
+"name": "Pizza",
+"price": 200,
+"category": "Fast Food",
+"rating": 4.5,
+"description": "Delicious cheesy pizza with fresh toppings",
+"image": "https://i.imgur.com/eTmWoAN.png"
+},
+{
+"id": 2,
+"name": "Burger",
+"price": 120,
+"category": "Fast Food",
+"rating": 4.2,
+"description": "Juicy burger with crispy patty and fresh veggies",
+"image": "https://i.imgur.com/4A7X9dG.png"
+},
+{
+"id": 3,
+"name": "Pasta",
+"price": 150,
+"category": "Italian",
+"rating": 4.3,
+"description": "Creamy pasta with rich sauce and herbs",
+"image": "https://i.imgur.com/2l5g5yR.png"
+},
+{
+"id": 4,
+"name": "French Fries",
+"price": 80,
+"category": "Snacks",
+"rating": 4.0,
+"description": "Crispy golden fries served hot",
+"image": "https://i.imgur.com/1pX5QH6.png"
+},
+{
+"id": 5,
+"name": "Sandwich",
+"price": 100,
+"category": "Snacks",
+"rating": 4.1,
+"description": "Grilled sandwich with vegetables and cheese",
+"image": "https://i.imgur.com/7yUvePI.png"
+},
+{
+"id": 6,
+"name": "Noodles",
+"price": 130,
+"category": "Chinese",
+"rating": 4.3,
+"description": "Spicy noodles with vegetables and sauces",
+"image": "https://i.imgur.com/3ZQ3Z3Z.png"
+},
+{
+"id": 7,
+"name": "Biryani",
+"price": 250,
+"category": "Indian",
+"rating": 4.7,
+"description": "Aromatic biryani with rich spices and flavors",
+"image": "https://i.imgur.com/0umadnY.png"
+},
+{
+"id": 8,
+"name": "Ice Cream",
+"price": 90,
+"category": "Dessert",
+"rating": 4.6,
+"description": "Sweet and creamy ice cream with multiple flavors",
+"image": "https://i.imgur.com/f1Q0w5k.png"
+}
 ]
